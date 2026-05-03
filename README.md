@@ -18,23 +18,18 @@
 
 ## 📦 安装说明 (Installation)
 
-目前本项目暂未发布到插件市场，你可以通过源码在本地打包安装：
+### 方案 A：直接下载安装（推荐）
+1. [👉 点击这里下载最新版 VSIX 安装包](https://github.com/HugACDream/en-change/releases/download/v1.0.2/auto-switch-english-1.0.2.vsix)
+2. 打开 VS Code，进入左侧**扩展**面板。
+3. 点击面板右上角的 `...` -> 选择 **“从 VSIX 安装...” (Install from VSIX...)**。
+4. 选中你刚才下载的 `.vsix` 文件即可。
 
-1. 克隆本项目到本地：
-   ```bash
-   git clone [https://github.com/HugACDream/en-change.git]
-   ```
-2. 进入项目目录并安装依赖（需提前安装好 Node.js）：
-    ```bash
-    cd auto-switch-english
-    npm install
-    ```
-3. 安装打包工具并生成  安装包：.vsix
-    ```bash
-    npm install -g @vscode/vsce
-    npm run compile
-    vsce package
-    ```
-4. 在 VS Code 中安装：\
-打开 VS Code，进入左侧扩展面板 -> 点击右上角  -> 选择 “从 VSIX 安装...” (Install from VSIX...) -> 选中刚生成的  文件即可。\
-auto-switch-english-1.0.x.vsix
+### 方案 B：本地源码编译
+如果你想自己修改代码并编译：
+```bash
+git clone https://github.com/HugACDream/en-change.git
+cd auto-switch-english
+npm install
+npm run compile
+vsce package
+```
