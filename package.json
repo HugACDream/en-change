@@ -1,0 +1,27 @@
+{
+  "name": "auto-switch-english",
+  "displayName": "Auto Switch English",
+  "description": "VS Code 中英文自动切换，代码文件自动切换英文，文本文件自动切换中文",
+  "version": "1.0.2",
+  "engines": {
+    "vscode": "^1.80.0"
+  },
+  "categories": [
+    "Other"
+  ],
+  "activationEvents": [
+    "onStartupFinished"
+  ],
+  "main": "./out/extension.js",
+  "contributes": {},
+  "scripts": {
+    "vscode:prepublish": "npm run compile",
+    "compile": "tsc -p ./",
+    "watch": "tsc -watch -p ./"
+  },
+  "devDependencies": {
+    "@types/node": "^16.18.126",
+    "@types/vscode": "^1.80.0",
+    "typescript": "^5.1.3"
+  }
+}
